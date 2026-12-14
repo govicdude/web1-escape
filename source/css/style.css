@@ -1,0 +1,55 @@
+body {
+
+background-image: url(/assets/img/Chambre\ gaming\ adolescente\ aux\ néons\ chaleureux.png);
+background-size: cover;
+
+color: white;
+
+text-align: center;
+}
+
+.text {
+  color: white;
+font-size: large;
+display: inline-block;
+  border: 5px solid #9E8FDF;
+border-radius: 25px;
+margin-left: 35%;
+margin-right: 35%;
+margin-top: 40vh;
+background: linear-gradient( to bottom, #9E8FDF, #321f88);
+}
+
+
+
+
+
+
+a {
+
+  color: white;
+  padding-left: 1vw;
+padding-right: 2vw;
+text-decoration: none;
+} 
+
+.button {
+  font-size: large;
+ border: 5px solid #251b54 ;
+
+background-color: rgba(50, 31, 136, 0.5);
+border-radius: 25px;
+margin-left: 44%;
+margin-right: 44%;
+margin-top: 10vh;
+padding-bottom: 3vh;
+padding-top: 2vh;
+
+
+}
+
+.button :hover {
+
+color: black;
+
+}

@@ -1,0 +1,28 @@
+body {
+
+  background-image: url(/assets/img/Cuisine\ moderne\ en\ marbre\ noir\ et\ accents\ dorés.png);
+  background-size: cover;
+
+}
+
+header {
+
+  border: 5px solid #9E8FDF;
+  border-radius: 15px;
+  background-color: rgba(158, 143, 223, 0.5);
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  margin-left: 35vw;
+  margin-right: 35vw;
+  text-align: center;
+}
+
+.note {
+  opacity: 0;
+  color: red;
+  font-size: 200px;
+  position: relative;
+  left: 77vw;
+}

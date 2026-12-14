@@ -1,0 +1,71 @@
+body {
+
+  background-image: url(/assets/img/Salon\ moderne\ vert\ émeraude\ et\ doré.png);
+  background-size: cover;
+
+}
+
+
+.note, .notetip {
+  position: relative;
+  top: 20vh;
+  left: 80vw;
+  
+}
+
+.notetip {
+  opacity: 0;
+  position: relative;
+  left: 75.7vw;
+  top: 14vh;
+  color: white;
+  font-size: 170px;
+}
+
+.phone {
+  position: fixed;
+  top: 65vh;
+  left: 130vh;
+  opacity:0.06;
+  max-width: 100px;
+}
+
+.phone:hover {
+  opacity: 1;
+  transform: rotate(35deg);
+  max-width: 120px;
+
+}
+
+.crowbar {
+  position: relative;
+  top: 78vh;
+  left: 40vw;
+  transform: rotate(270deg);
+  opacity: 0.06;
+
+
+}
+
+.crowbar:hover {
+  opacity: 0.5;
+}
+
+.remote {
+position:fixed;
+left: 29vw;
+top: 73vh;
+max-width: 75px;
+max-height: 32.5px;
+opacity: 0.07;
+}
+
+.remote:hover {
+  z-index: 1;
+  top: 69vh;
+  opacity: 1;
+  max-width: 300px;
+  max-height: 150px;
+
+
+}

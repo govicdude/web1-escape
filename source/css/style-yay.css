@@ -1,0 +1,49 @@
+body {
+
+  background: url(/assets/img/4c4f3c9837328d202ffb69af3007d8c7.jpg);
+  background-size: cover;
+  
+}
+
+
+header {
+
+  border: 5px solid #9E8FDF;
+  border-radius: 15px;
+  background-color: rgba(	158, 143, 223, 0.5);
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+  margin-left: 35vw;
+  margin-right: 35vw;
+  text-align: center;
+}
+
+a {
+
+  color: white;
+  padding-left: 2vw;
+padding-right: 2vw;
+text-decoration: none;
+} 
+
+.button {
+  font-size: large;
+ border: 5px solid #251b54 ;
+
+background-color: rgba(50, 31, 136, 0.5);
+border-radius: 25px;
+margin-left: 44%;
+margin-right: 44%;
+margin-top: 10vh;
+padding-bottom: 2vh;
+padding-top: 2vh;
+
+}
+
+.button :hover {
+
+color: black;
+
+}
